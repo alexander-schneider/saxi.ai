@@ -1,0 +1,17 @@
+{
+  "name": "XTikAPI",
+  "description": "One API key and unified JSON schema for public posts, videos, comments, profiles, and trends across 19 Chinese and global social platforms (229 endpoints). Free trial credit included.",
+  "docsUrl": "https://xtikapi.com/docs",
+  "websiteUrl": "https://xtikapi.com",
+  "categories": [
+    "Development",
+    "Social",
+    "Marketing & SEO"
+  ],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": false,
+  "addedAt": "2026-11-30",
+  "notes": "229 normalized endpoints across Douyin, Xiaohongshu, WeChat, TikTok, YouTube, Instagram, X, Reddit, LinkedIn and more. Machine-readable catalog at https://xtikapi.com/v1/catalog, hosted MCP server at https://xtikapi.com/v1/mcp (94.5% measured token savings), plus official npm/PyPI SDKs. Pay per call from $0.002; errors never charged."
+}
