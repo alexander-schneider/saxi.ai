@@ -1,0 +1,14 @@
+{
+  "name": "BatchData API",
+  "description": "U.S. property data API for property search and lookup, skip tracing, comparable properties, and address and phone checks.",
+  "docsUrl": "https://developer.batchdata.com",
+  "websiteUrl": "https://batchdata.io",
+  "categories": ["Business", "Geocoding", "Data Validation"],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": false,
+  "addedAt": "2026-12-02",
+  "openapiUrl": "",
+  "notes": "Public docs at developer.batchdata.com cover REST APIs and a hosted MCP server at mcp.batchdata.com for AI agents and workflow tools. Listed because it is a documented, externally usable property-data API."
+}
