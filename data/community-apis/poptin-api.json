@@ -1,0 +1,17 @@
+{
+  "name": "Poptin API",
+  "description": "Manage website popups, forms, contacts, conversions, and email campaigns from your application.",
+  "docsUrl": "https://developers.poptin.com/docs/getting-started",
+  "websiteUrl": "https://www.poptin.com/",
+  "categories": [
+    "Marketing & SEO",
+    "Email"
+  ],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-02",
+  "openapiUrl": "",
+  "notes": "Useful for integrating website lead capture and email campaigns with existing apps. Available on all plans including Free, within plan limits. Uses an account-scoped Bearer API key."
+}
