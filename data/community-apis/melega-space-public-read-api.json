@@ -1,13 +1,16 @@
 {
   "name": "Melega Space Public Read API (Beta)",
-  "description": "Read public project discovery records and platform component status from Melega Space.",
+  "description": "Read the public platform endpoint catalogue and component status for Melega Space.",
   "docsUrl": "https://melega.space/developers",
   "websiteUrl": "https://melega.space/",
-  "categories": ["Cryptocurrency"],
+  "categories": [
+    "Cryptocurrency"
+  ],
   "auth": "No Auth",
-  "cors": "Unknown",
+  "cors": "Yes",
   "https": true,
   "free": true,
   "openapiUrl": "",
-  "notes": "The public read beta documents a platform catalogue and project discovery. The catalogue can be fetched over HTTPS without credentials. This entry covers only the documented public read surface."
+  "notes": "Scope: the keyless platform catalogue and component status GET endpoints. Attribute data to Melega Space with a source link. The free public tier is for reasonable non-commercial polling.",
+  "addedAt": "2026-12-03"
 }
