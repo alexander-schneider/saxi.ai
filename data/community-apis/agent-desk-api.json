@@ -1,0 +1,18 @@
+{
+  "name": "Agent Desk API",
+  "description": "Check U.S. insurance lead contact details, look up state calling rules, and estimate acquisition cost per bound policy.",
+  "docsUrl": "https://yellowstake.com/tools/agent-desk#mcp",
+  "websiteUrl": "https://yellowstake.com/tools/agent-desk",
+  "categories": [
+    "Data Validation",
+    "Business"
+  ],
+  "auth": "No Auth",
+  "cors": "Yes",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-04",
+  "openapiUrl": "",
+  "protocol": "REST",
+  "notes": "CRM and agency workflow developers can use the JSON endpoints to validate lead inputs or compare contact windows for manual calls, autodialed calls, and texts. The public endpoints are rate-limited and do not send messages."
+}
