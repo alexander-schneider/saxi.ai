@@ -1,0 +1,16 @@
+{
+  "name": "Melega Space Public Read API (Beta)",
+  "description": "Read the public platform endpoint catalogue and component status for Melega Space.",
+  "docsUrl": "https://melega.space/developers",
+  "websiteUrl": "https://melega.space/",
+  "categories": [
+    "Cryptocurrency"
+  ],
+  "auth": "No Auth",
+  "cors": "Yes",
+  "https": true,
+  "free": true,
+  "openapiUrl": "",
+  "notes": "Scope: the keyless platform catalogue and component status GET endpoints. Attribute data to Melega Space with a source link. The free public tier is for reasonable non-commercial polling.",
+  "addedAt": "2026-12-03"
+}
