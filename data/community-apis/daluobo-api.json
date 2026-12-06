@@ -1,0 +1,16 @@
+{
+  "name": "Daluobo API",
+  "description": "OpenAI-compatible API relay for accessing several AI model families through one endpoint and API key.",
+  "docsUrl": "https://github.com/ElilmA/daluobo-api-examples/blob/main/README.ru.md",
+  "websiteUrl": "https://daluobo.cc.cd",
+  "categories": [
+    "Development"
+  ],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": false,
+  "addedAt": "2026-12-06",
+  "openapiUrl": "",
+  "notes": "Public Python, Node.js and curl integration examples are available. The service exposes a third-party API to external developers."
+}
