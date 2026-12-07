@@ -1,0 +1,18 @@
+{
+  "name": "FeedMCP",
+  "description": "Unified pay-per-call REST API and hosted MCP server for public posts, comments, creators, ads, and search trends across 21 global and Chinese social platforms (193 endpoints). $0.10 free trial.",
+  "docsUrl": "https://feedmcp.com/docs/",
+  "websiteUrl": "https://feedmcp.com",
+  "categories": [
+    "Development",
+    "Social",
+    "Marketing & SEO"
+  ],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": false,
+  "addedAt": "2026-12-05",
+  "openapiUrl": "https://feedmcp.com/openapi.json",
+  "notes": "REST API with OpenAPI spec at https://feedmcp.com/openapi.json, hosted Streamable HTTP MCP server at https://api.feedmcp.com/mcp, Python SDK (feedmcp-sdk), and JS/TS SDK + CLI (feedmcp). $0.10 free trial credit on email signup (no card), then pay per call from $0.0003; failed calls are free."
+}
