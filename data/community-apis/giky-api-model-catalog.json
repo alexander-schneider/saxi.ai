@@ -1,0 +1,18 @@
+{
+  "name": "Giky API Model Catalog",
+  "description": "Returns public model parameters, USD rates and availability for image and video generation, so developers can build model pickers and estimate job costs.",
+  "docsUrl": "https://gikyapi.com/docs/#section-3",
+  "websiteUrl": "https://gikyapi.com/",
+  "categories": [
+    "Machine Learning",
+    "Video"
+  ],
+  "auth": "No Auth",
+  "cors": "No",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-06",
+  "openapiUrl": "https://gikyapi.com/openapi.json",
+  "protocol": "REST",
+  "notes": "GET https://gikyapi.com/api/catalog needs no key or account. Public data is useful for model discovery and cost estimation. No numerical read rate limit is published in the endpoint reference. Generation jobs are separate and require a bearer key and prepaid balance."
+}
