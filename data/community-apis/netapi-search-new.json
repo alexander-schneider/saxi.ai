@@ -1,0 +1,16 @@
+{
+  "name": "NetAPI search-new",
+  "description": "Searches the domains first seen in the last 7 days in more than 1,100 domain zones with daily registry data, by any substring of 4 or more characters.",
+  "docsUrl": "https://netapi.com/help/api/#search-new",
+  "websiteUrl": "https://netapi.com",
+  "categories": [
+    "Search"
+  ],
+  "auth": "No Auth",
+  "cors": "Yes",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-06",
+  "openapiUrl": "https://raw.githubusercontent.com/coderockers/netapi/main/openapi.yaml",
+  "notes": "Free JSON API with no key and no sign-up for up to 50 searches a day, 100 with a free account. Example: https://netapi.com/api-json/?method=search-new&q=paypal&days=2. Useful for finding look-alike and phishing registrations of a brand soon after they appear."
+}
