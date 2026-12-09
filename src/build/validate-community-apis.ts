@@ -171,6 +171,16 @@ async function main(): Promise<void> {
     .sort();
   const issues: ValidationIssue[] = [];
 
+  // The site build reads only top-level files, so a submission saved inside a folder
+  // (for example `my-api.json/my-api.json`) would pass CI and never be published.
+  for (const entry of entries.filter((entry) => entry.isDirectory())) {
+    issues.push({
+      file: `${entry.name}/`,
+      message:
+        "Submission files must sit directly in `data/community-apis/`, not in a folder. The build only reads top-level `.json` files, so this entry would never be published."
+    });
+  }
+
   for (const file of files) {
     const raw = await readFile(resolve(COMMUNITY_APIS_DIR, file), "utf8");
     try {
