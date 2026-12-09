@@ -1,0 +1,18 @@
+{
+  "name": "NodeRings API",
+  "description": "Public price list of every VPS plan on the NodeRings marketplace, one entry per plan per location, as JSON with no key.",
+  "docsUrl": "https://docs.noderings.com",
+  "websiteUrl": "https://noderings.com",
+  "categories": [
+    "Development",
+    "Commerce"
+  ],
+  "auth": "No Auth",
+  "cors": "Yes",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-09",
+  "openapiUrl": "",
+  "protocol": "REST",
+  "notes": "https://noderings.com/pricing.json needs no key and sends CORS headers, so an agent can compare live VPS prices by provider and location. The rest of the NodeRings API (ordering and managing servers and DNS records) needs an API key."
+}
