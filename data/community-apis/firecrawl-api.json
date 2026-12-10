@@ -1,6 +1,6 @@
 {
   "name": "Firecrawl API",
-  "description": "Web scraping, crawling, search, browser, and agent API for turning websites into LLM-ready data.",
+  "description": "Firecrawl is a data connector that gives AI agents the live web and Firecrawl Alexandria through one API.",
   "docsUrl": "https://docs.firecrawl.dev/api-reference/v2-introduction",
   "websiteUrl": "https://www.firecrawl.dev/",
   "categories": ["Search", "Development", "Machine Learning"],
