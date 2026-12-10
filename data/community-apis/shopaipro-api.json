@@ -1,0 +1,16 @@
+{
+  "name": "ShopAIPro API",
+  "description": "AI model gateway for coding tools such as Codex CLI and Claude Code, with API-key authentication and prepaid credits.",
+  "docsUrl": "https://shopaipro.tech/en/docs",
+  "websiteUrl": "https://shopaipro.tech/en",
+  "categories": [
+    "Development",
+    "Machine Learning"
+  ],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": false,
+  "openapiUrl": "",
+  "notes": "The public documentation shows how developers can configure external coding clients with a ShopAIPro API key."
+}
