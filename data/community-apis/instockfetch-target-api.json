@@ -1,0 +1,17 @@
+{
+  "name": "InStockFetch Target API",
+  "description": "Independent Target US inventory, product details, pricing, reviews, and store lookup through a REST API.",
+  "docsUrl": "https://instockfetch.com/docs",
+  "websiteUrl": "https://instockfetch.com/",
+  "categories": [
+    "Shopping",
+    "Commerce"
+  ],
+  "auth": "API Key",
+  "cors": "No",
+  "https": true,
+  "free": false,
+  "addedAt": "2026-12-10",
+  "openapiUrl": "https://instockfetch.com/api/v1/openapi.json",
+  "notes": "Supports Target US availability checks by ZIP code, product and price lookups, and store research. Eligible Basic accounts receive 100 one-time introductory units. Paid plans start at $9/month."
+}
