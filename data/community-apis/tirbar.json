@@ -1,0 +1,18 @@
+{
+  "name": "Tirbar – Brawl Stars Predictions API",
+  "description": "Independent pre-match win probabilities for professional Brawl Stars esports via a licensed B2B JSON REST API.",
+  "docsUrl": "https://tirbar.pl/api-overview/",
+  "websiteUrl": "https://tirbar.pl/",
+  "categories": [
+    "Games & Comics",
+    "Sports & Fitness",
+    "Business"
+  ],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": false,
+  "addedAt": "2026-12-14",
+  "openapiUrl": "https://tirbar.pl/openapi.json",
+  "notes": "Specialized Brawl Stars forecasting API for sportsbooks, trading teams, esports data providers and analytics platforms. Provides independent match-win probabilities and set-score distributions where available. Public historical D-1 benchmark covering 321 professional series: 70.56% accuracy, 0.566 log loss and 0.193 Brier score. Commercial access requires individual approval, custom licensing and Bearer authentication. Pricing is negotiated individually. Contact: contact@tirbar.pl."
+}
