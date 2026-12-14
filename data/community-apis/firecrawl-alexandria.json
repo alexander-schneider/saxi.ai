@@ -1,0 +1,14 @@
+{
+  "name": "Firecrawl Alexandria",
+  "description": "Firecrawl Alexandria is an API aggregator that gives AI agents a wide range of data providers through one Firecrawl API key.",
+  "docsUrl": "https://docs.firecrawl.dev/features/alexandria",
+  "websiteUrl": "https://alexandria.firecrawl.dev/",
+  "categories": ["Search", "Business", "Development"],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-10",
+  "openapiUrl": "",
+  "notes": "Firecrawl Alexandria has public docs and uses the same API key and free plan credits as the Firecrawl API already listed on saxi.ai. Agents find a data tool, check its inputs and price, then run it through the Firecrawl API, MCP server or CLI. Finding tools is free; each run costs the Firecrawl credits shown on that tool."
+}
