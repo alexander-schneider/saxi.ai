@@ -1,0 +1,17 @@
+{
+  "name": "SentiStream API",
+  "description": "Financial news and social sentiment with company entities, trending tickers and a market sentiment gauge, as JSON.",
+  "docsUrl": "https://sentistream.dev/docs",
+  "websiteUrl": "https://sentistream.dev",
+  "categories": [
+    "Finance",
+    "News"
+  ],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-10",
+  "openapiUrl": "https://sentistream.dev/openapi.yaml",
+  "notes": "Public documentation and an OpenAPI 3.1 definition are available. The free plan has 250 requests a month and 30 days of history; an API key is needed. Signals are descriptive (bullish, bearish, neutral), never buy or sell advice."
+}
