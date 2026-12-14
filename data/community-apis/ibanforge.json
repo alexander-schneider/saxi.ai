@@ -1,0 +1,16 @@
+{
+  "name": "IBANforge",
+  "description": "IBAN format and checksum checks are free without a key. IBAN validation with bank and BIC lookup where available has a keyless trial of 25 validations per week per source address. Paid access is also available.",
+  "docsUrl": "https://ibanforge.com/docs",
+  "websiteUrl": "https://ibanforge.com/?src=annuaire",
+  "categories": [
+    "Finance"
+  ],
+  "auth": "No Auth",
+  "cors": "No",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-14",
+  "openapiUrl": "https://api.ibanforge.com/openapi.json",
+  "notes": "Le contrôle public du format permet de repérer les erreurs de saisie. Les références bancaires disponibles sont accompagnées de leur source. Seule la route POST /v1/iban/validate bénéficie de l’essai indiqué. L’API ne confirme ni l’existence du compte ni son titulaire et n’exécute aucun paiement."
+}
