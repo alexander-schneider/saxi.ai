@@ -1,0 +1,17 @@
+{
+  "name": "Health Vietnam API",
+  "description": "Free, zero-auth OpenAPI 3.1 medical search, knowledge-graph, and 16-calculator API alongside a Remote MCP server, 5 SKILL.md clinical skills, and a 15-language health directory.",
+  "docsUrl": "https://github.com/healthvietnam/healthvietnam.com",
+  "websiteUrl": "https://healthvietnam.com/en",
+  "categories": [
+    "Health",
+    "Open Data"
+  ],
+  "auth": "No Auth",
+  "cors": "Yes",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-16",
+  "openapiUrl": "https://healthvietnam.com/openapi.json",
+  "notes": "Provides public health reference guides across 15 languages, zero-auth JSON search and 2-level medical knowledge-graph endpoints, 16 free WHO Asia-Pacific clinical calculators, 5 installable SKILL.md skills, and a Streamable HTTP Remote MCP server at https://healthvietnam.com/mcp under CC BY 4.0."
+}
