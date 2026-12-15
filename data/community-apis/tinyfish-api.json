@@ -1,0 +1,14 @@
+{
+  "name": "TinyFish Search and Fetch API",
+  "description": "TinyFish gives AI agents web search results as JSON and web pages as clean Markdown, HTML or JSON, with one API key.",
+  "docsUrl": "https://docs.tinyfish.ai",
+  "websiteUrl": "https://www.tinyfish.ai",
+  "categories": ["Search", "Development", "Machine Learning"],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-15",
+  "openapiUrl": "https://agent.tinyfish.ai/v1/openapi/search",
+  "notes": "TinyFish has public docs and OpenAPI specs. Search returns ranked web, news and research-paper results; Fetch reads up to 10 URLs per call, including pages that need JavaScript. The same key also runs a web agent. An MCP server is at https://agent.tinyfish.ai/mcp."
+}
