@@ -1,0 +1,16 @@
+{
+  "name": "OneFeedAPI",
+  "description": "Search public posts and retrieve comments and trend lists across social platforms including Xiaohongshu, Douyin and WeChat.",
+  "docsUrl": "https://onefeedapi.com/docs/",
+  "websiteUrl": "https://onefeedapi.com/",
+  "categories": [
+    "Social"
+  ],
+  "auth": "API Key",
+  "cors": "No",
+  "https": true,
+  "free": false,
+  "addedAt": "2026-12-16",
+  "openapiUrl": "https://onefeedapi.com/openapi.json",
+  "notes": "Developers can inspect supported operations and prices through the public catalog before making metered requests. Live data requires credits."
+}
