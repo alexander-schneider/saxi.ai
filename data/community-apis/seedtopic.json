@@ -1,0 +1,17 @@
+{
+  "name": "SeedTopic",
+  "description": "Self-serve Reddit marketing API for subreddit rule pre-checking, compliance-checked post, comment, and OP-reply scheduling, and logged-out visibility verification.",
+  "docsUrl": "https://seedtopic.com/api-docs?lang=en",
+  "websiteUrl": "https://seedtopic.com/en/home",
+  "categories": [
+    "Social",
+    "Marketing & SEO"
+  ],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": false,
+  "addedAt": "2026-12-17",
+  "openapiUrl": "https://seedtopic.com/api-docs/openapi.json",
+  "notes": "Public OpenAPI 3.1 specification and interactive browser playground at https://seedtopic.com/api-docs?lang=en#playground plus a free no-signup subreddit rule pre-checker at https://seedtopic.com/tools/subreddit-precheck and a zero-dependency Python 3.10+ MCP server with offline --demo mode at https://github.com/Pocketaigc/seedtopic-mcp. Live post and comment publishing uses prepaid credits."
+}
