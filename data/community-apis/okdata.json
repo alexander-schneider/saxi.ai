@@ -1,0 +1,18 @@
+{
+  "name": "okdata",
+  "description": "Public posts, comments, profiles, search results and trending lists from TikTok, YouTube, X, Instagram, Reddit, RedNote, Douyin, WeChat and other platforms through one REST API and a remote MCP server.",
+  "docsUrl": "https://okdata.online/docs/",
+  "websiteUrl": "https://okdata.online",
+  "categories": [
+    "Social",
+    "Development",
+    "Marketing & SEO"
+  ],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": false,
+  "addedAt": "2026-12-18",
+  "openapiUrl": "https://okdata.online/openapi.json",
+  "notes": "Developers and AI agents can read public social and content data without platform accounts: 583 endpoints on 77 platforms (https://okdata.online/llms.txt), an OpenAPI 3.1 spec, SDKs on PyPI (okdata) and npm (@okdata/sdk), and an MCP server at https://api.okdata.online/mcp. Endpoint lookup is free and keyless; data calls are paid per call from $0.00033, and a new key comes with $0.20 of trial credit."
+}
