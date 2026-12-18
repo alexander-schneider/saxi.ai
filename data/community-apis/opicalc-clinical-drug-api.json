@@ -1,0 +1,15 @@
+{
+  "name": "OpiCalc Clinical & Drug API",
+  "description": "Search structured clinical drug data and guidelines, check medication interactions, and compute supported clinical scores through a REST API.",
+  "docsUrl": "https://www.opicalc.com/developers/docs",
+  "websiteUrl": "https://www.opicalc.com/developers",
+  "categories": ["Health", "Science & Math"],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-18",
+  "openapiUrl": "https://www.opicalc.com/api/v1/openapi.json",
+  "protocol": "REST",
+  "notes": "A recurring sandbox allowance supports calculator computation, drug search and pairwise interaction checks. Full monographs, batch screening and guidelines require an eligible paid plan or credits. Commercial use depends on the applicable plan and terms."
+}
