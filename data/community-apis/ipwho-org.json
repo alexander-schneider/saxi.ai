@@ -1,0 +1,14 @@
+{
+  "name": "IPWho.org IP Geolocation API",
+  "description": "IP geolocation with ASN, timezone and currency data; every field on every plan.",
+  "docsUrl": "https://www.ipwho.org/docs/gettingstarted/overview",
+  "websiteUrl": "https://www.ipwho.org",
+  "categories": ["Geocoding"],
+  "auth": "API Key",
+  "cors": "Yes",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-18",
+  "openapiUrl": "https://www.ipwho.org/openapi.yaml",
+  "notes": "We run IPWho.org. Free plan: 2,000 lookups per day with every data field. Paid, billed yearly: $2.50 a month for 5,000 per day, $10 a month for 250,000. The docs and the OpenAPI file are public, with no login."
+}
