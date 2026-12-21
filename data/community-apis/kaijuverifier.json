@@ -1,0 +1,18 @@
+{
+  "name": "KaijuVerifier",
+  "description": "7-Layer Smart SMTP email verification, Microsoft 365 catch-all resolution, 196,600+ disposable domain detection, and free keyless SPF/DKIM/DMARC/MTA-STS/OpenPGP WKD domain security REST API.",
+  "docsUrl": "https://kaijuverifier.com/api-docs",
+  "websiteUrl": "https://kaijuverifier.com/",
+  "categories": [
+    "Email",
+    "Data Validation",
+    "Development"
+  ],
+  "auth": "API Key",
+  "cors": "Yes",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-21",
+  "openapiUrl": "https://raw.githubusercontent.com/PabloCirre/kaijuverifier-sdks/main/openapi/openapi.json",
+  "notes": "Includes free keyless CORS-enabled domain deliverability (SPF/DKIM/DMARC/MTA-STS/TLS-RPT/DNSBL) and RFC 9580 OpenPGP WKD endpoints, plus 250 free email verification credits on signup ($0 charged for unknown/unresolved catch-all) and an Official MCP Registry server (com.kaijuverifier/email-verifier-mcp)."
+}
