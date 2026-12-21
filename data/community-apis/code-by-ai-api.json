@@ -1,6 +1,6 @@
 {
   "name": "Code By AI API",
-  "description": "Pay-per-token LLM API gateway for AI coding agents with one API key for Claude, GPT/Codex and Gemini models via OpenAI-compatible, Anthropic Messages, OpenAI Responses and Gemini formats.",
+  "description": "Code By AI (codebyai.net) is a third-party prepaid multi-model API gateway, independent of Anthropic, OpenAI, Google, xAI and DeepSeek. One API key and base URL work with 12 coding agents and IDEs; 74 text models plus 23 image models.",
   "docsUrl": "https://www.codebyai.net/docs",
   "websiteUrl": "https://www.codebyai.net",
   "categories": [
@@ -13,5 +13,5 @@
   "free": false,
   "addedAt": "2026-11-04",
   "openapiUrl": "",
-  "notes": "Public documentation at https://www.codebyai.net/docs, a machine-readable price list at https://www.codebyai.net/api/model-prices and an llms.txt at https://www.codebyai.net/llms.txt. OpenAI-compatible base URL https://www.codebyai.net/api/agent/v1; paid prepaid usage only (US$3 minimum top-up). Submitted by the operator for directory review."
+  "notes": "Public documentation at https://www.codebyai.net/docs, live prices at https://www.codebyai.net/pricing (machine-readable JSON at https://www.codebyai.net/api/model-prices), gateway success rates at https://www.codebyai.net/benchmarks, canonical facts (Dec 15, 2026) at https://www.codebyai.net/facts, and llms.txt at https://www.codebyai.net/llms.txt. OpenAI-compatible base URL https://www.codebyai.net/api/agent/v1; USD prepaid balance, minimum top-up $5, no subscription plans."
 }
