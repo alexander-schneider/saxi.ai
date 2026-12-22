@@ -1,0 +1,17 @@
+{
+  "name": "Kunavo Pricing Feed",
+  "description": "Returns model IDs, USD rates, billing units and input-length tiers so developers can estimate costs before making text or media requests.",
+  "docsUrl": "https://cooldk.github.io/kunavo-examples/pricing-feed/",
+  "websiteUrl": "https://kunavo.com/",
+  "categories": [
+    "Machine Learning",
+    "Development"
+  ],
+  "auth": "No Auth",
+  "cors": "Yes",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-22",
+  "openapiUrl": "https://cooldk.github.io/kunavo-examples/pricing-feed/openapi.json",
+  "notes": "GET https://kunavo.com/pricing.json requires no account, key or payment. Its billing units let callers distinguish a per-call rate from a per-second rate when estimating video costs. Only the read-only pricing feed is submitted. Inference is a separate paid service."
+}
