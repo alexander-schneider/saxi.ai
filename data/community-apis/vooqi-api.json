@@ -1,0 +1,17 @@
+{
+  "name": "Vooqi API (伍六七API)",
+  "description": "Independent paid multi-model AI API gateway with API-key authentication and public integration guides.",
+  "docsUrl": "https://vooqi.xyz/docs/",
+  "websiteUrl": "https://vooqi.xyz/",
+  "categories": [
+    "Machine Learning",
+    "Development"
+  ],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": false,
+  "addedAt": "2026-12-22",
+  "openapiUrl": "",
+  "notes": "A paid third-party AI gateway with public integration documentation covering API-key authentication, model-group selection and client setup. Model access depends on the selected key and group; current availability and prices are in the public model marketplace."
+}
