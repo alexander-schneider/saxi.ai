@@ -1,0 +1,18 @@
+{
+  "name": "Fruit AI Relay",
+  "description": "Pay-as-you-go API relay giving developers one API key for Claude, GPT, Gemini and DeepSeek models, with OpenAI-compatible and Anthropic-compatible endpoints billed per token against a prepaid USD balance.",
+  "docsUrl": "https://www.cscxigua.com/en/",
+  "websiteUrl": "https://www.cscxigua.com/",
+  "categories": [
+    "Machine Learning",
+    "Development"
+  ],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": false,
+  "addedAt": "2026-12-22",
+  "openapiUrl": "",
+  "protocol": "REST",
+  "notes": "Public English overview at https://www.cscxigua.com/en/ lists both base URLs (OpenAI-compatible https://api.cscxigua.com/v1, Anthropic-compatible https://api.cscxigua.com), signup steps and per-token USD prices; Chinese guides are at https://www.cscxigua.com/guides/first-call.html and https://www.cscxigua.com/llms.txt. Paid prepaid usage only: no free plan and no signup credit; one account per public IP. Submitted by the operator for directory review."
+}
