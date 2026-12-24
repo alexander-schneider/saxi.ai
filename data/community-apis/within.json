@@ -1,0 +1,17 @@
+{
+  "name": "within",
+  "description": "Live stock, sizes and prices of designer clothes, shoes and bags at independent boutiques, with size conversion, import duty and delivered prices.",
+  "docsUrl": "https://shopwithin.co/agents",
+  "websiteUrl": "https://shopwithin.co",
+  "categories": [
+    "Shopping",
+    "Commerce"
+  ],
+  "auth": "No Auth",
+  "cors": "Yes",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-23",
+  "openapiUrl": "https://shopwithin.co/openapi.json",
+  "notes": "Open to any developer, free, with no account and no key, about 20 calls a minute. It says which shop has a piece in a given size today, read from the shop's own stock, so a program does not have to read shop pages."
+}
