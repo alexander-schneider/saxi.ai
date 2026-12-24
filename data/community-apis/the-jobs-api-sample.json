@@ -1,0 +1,14 @@
+{
+  "name": "The Jobs API Sample",
+  "description": "Search a daily sample of 500 US job postings by title, state or remote status and retrieve descriptions and original posting links.",
+  "docsUrl": "https://thejobsapi.com/docs",
+  "websiteUrl": "https://thejobsapi.com/",
+  "categories": ["Jobs"],
+  "auth": "No Auth",
+  "cors": "Yes",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-24",
+  "openapiUrl": "",
+  "notes": "Developers can test filtering and cursor pagination at https://api.thejobsapi.com/v1/demo/jobs?limit=3 without an account. Everyone sees the same 500 US jobs, refreshed at midnight UTC. The full catalog is separate and requires an API key."
+}
