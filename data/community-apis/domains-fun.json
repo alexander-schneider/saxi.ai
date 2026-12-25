@@ -1,0 +1,18 @@
+{
+  "name": "domains.fun public API",
+  "description": "Look up domain renewal rates by extension, estimate a name’s resale range, explore potential buyer audiences and search verified public domain listings.",
+  "docsUrl": "https://domains.fun/developers",
+  "websiteUrl": "https://domains.fun",
+  "categories": [
+    "Business",
+    "Development",
+    "Marketing & SEO"
+  ],
+  "auth": "No Auth",
+  "cors": "Yes",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-25",
+  "openapiUrl": "https://domains.fun/openapi.json",
+  "notes": "Developers can compare renewal costs with reported sales and show the evidence behind a price estimate. The four public endpoints are read-only and rate limited. Buyer ideas describe audiences and possible uses. Private portfolios and paid company research are outside this API."
+}
