@@ -145,7 +145,7 @@ function canonicalAuth(rawValue: string | undefined): string {
     return "Unknown";
   }
 
-  if (value === "no" || value === "none") {
+  if (value === "no" || value === "none" || value === "no auth") {
     return "No Auth";
   }
 
