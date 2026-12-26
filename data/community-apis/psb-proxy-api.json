@@ -1,0 +1,16 @@
+{
+  "name": "PSB Proxy API",
+  "description": "Generate and manage residential and static proxies through a REST API.",
+  "docsUrl": "https://psbproxy.io/api/docs/",
+  "websiteUrl": "https://psbproxy.io/",
+  "categories": [
+    "Development"
+  ],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": false,
+  "addedAt": "2026-12-26",
+  "openapiUrl": "",
+  "notes": "Public documentation covers residential and static proxy management. Authentication uses an account API token in the Authorization: Bearer header. Paid proxy service; no recurring free public API plan is claimed. CORS has not been independently tested. Submitted by a PSB PROXY marketing representative."
+}
