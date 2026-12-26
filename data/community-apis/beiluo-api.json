@@ -1,0 +1,17 @@
+{
+  "name": "北洛API (Beiluo API)",
+  "description": "Independently operated, usage-billed API gateway for integrating text and image models through OpenAI-compatible endpoints.",
+  "docsUrl": "https://beiluoxi.xyz/help/_full.html",
+  "websiteUrl": "https://beiluoxi.xyz/",
+  "categories": [
+    "Development",
+    "Machine Learning"
+  ],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": false,
+  "addedAt": "2026-12-09",
+  "openapiUrl": "",
+  "notes": "For developers integrating text and image model APIs. Independently operated gateway. Usage-based CNY prices and model availability are published at https://beiluoxi.xyz/model-plaza and https://beiluoxi.xyz/api/provider/pricing . API access requires an account and a key. See the public Chinese integration guide for setup."
+}
