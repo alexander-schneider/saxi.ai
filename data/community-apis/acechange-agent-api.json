@@ -1,0 +1,14 @@
+{
+  "name": "AceChange Agent API",
+  "description": "Get quotes and create anonymous wallet-to-wallet crypto swaps, checkouts, invoices and payment links over REST or MCP.",
+  "docsUrl": "https://www.acechange.io/ai-agent-docs/",
+  "websiteUrl": "https://www.acechange.io/ai-agents/",
+  "categories": ["Cryptocurrency", "Payments"],
+  "auth": "API Key",
+  "cors": "Yes",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-27",
+  "openapiUrl": "https://www.acechange.io/wp-json/acechange-agent/v1/openapi.json",
+  "notes": "Developers of apps and AI agents can create a key through the API itself and swap between 1,900+ cryptocurrencies. The agent keeps its own wallet and signs its own transactions. There is no subscription; the swap fee is included in the quoted rate. A remote MCP server and an OpenAPI description are public. Submitted by the AceChange team."
+}
