@@ -1,0 +1,18 @@
+{
+  "name": "Muse Video",
+  "description": "Turn a text prompt into a multi-scene AI video with synchronized sound, clips up to 30 seconds long, and consistent characters guided by image or video references.",
+  "docsUrl": "https://muse-video.ai/",
+  "websiteUrl": "https://muse-video.ai/",
+  "categories": [
+    "Video",
+    "Machine Learning",
+    "Art & Design"
+  ],
+  "auth": "Unknown",
+  "cors": "Unknown",
+  "https": true,
+  "free": false,
+  "addedAt": "2026-12-28",
+  "openapiUrl": "",
+  "notes": "Muse Video (image to video AI) is a public web app for creating short multi-scene videos with native synchronized audio and consistent styling from a prompt or reference media. Listed for developers and creators evaluating text-to-video and image-to-video workflows; public product information is at https://muse-video.ai/."
+}
