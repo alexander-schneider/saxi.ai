@@ -1,0 +1,17 @@
+{
+  "name": "Outrun API",
+  "description": "Prepaid multi-model AI API for text, image, video and speech generation, with OpenAI-compatible, Anthropic Messages and Gemini request formats.",
+  "docsUrl": "https://outrun.to/docs/api",
+  "websiteUrl": "https://outrun.to/",
+  "categories": [
+    "Development",
+    "Machine Learning"
+  ],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": false,
+  "addedAt": "2026-12-28",
+  "openapiUrl": "https://outrun.to/openapi.json",
+  "notes": "Developers can use one API key and USD balance for model requests across providers. Published model-specific usage rates and public pricing JSON are at https://outrun.to/pricing and https://api.outrun.to/pricing. Eligible new accounts receive a one-time $0.10 credit, not a recurring free plan. Model generation requires authentication; CORS has not been independently tested."
+}
