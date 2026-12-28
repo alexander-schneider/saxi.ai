@@ -1,0 +1,16 @@
+{
+  "name": "Agent Parts",
+  "description": "Search AI developer tools by task, interface or MCP transport and get setup instructions, review dates and documentation links for each tool without an API key.",
+  "docsUrl": "https://agentparts.dev/data/",
+  "websiteUrl": "https://agentparts.dev/",
+  "categories": [
+    "Development"
+  ],
+  "auth": "No Auth",
+  "cors": "Yes",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-28",
+  "openapiUrl": "https://agentparts.dev/openapi.json",
+  "notes": "Developers can filter for an MCP transport and authentication method before choosing a tool, then check the publisher sources for each match. The two read-only REST endpoints share a limit of 120 requests per minute per IP address with the MCP server."
+}
