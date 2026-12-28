@@ -1,0 +1,17 @@
+{
+  "name": "Face Lookup",
+  "description": "Upload an authorized portrait, review similar faces from public pages, and open available source links.",
+  "docsUrl": "https://facelookup.net/about",
+  "websiteUrl": "https://facelookup.net/",
+  "categories": [
+    "Search",
+    "Machine Learning"
+  ],
+  "auth": "Unknown",
+  "cors": "Unknown",
+  "https": true,
+  "free": false,
+  "addedAt": "2026-12-28",
+  "openapiUrl": "",
+  "notes": "Face Lookup is a reverse face search service for checking where your own or an authorized portrait appears across public web sources. Users upload a photo, review similar public matches, and open the original source links; results do not verify identity. Its public pricing page documents paid search packs, so free is set to false."
+}
