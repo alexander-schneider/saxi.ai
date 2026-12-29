@@ -1,0 +1,17 @@
+{
+  "name": "Movoa",
+  "description": "Unlimited AI video generator with sound: on paid plans the tenth take of a shot costs what the first did, and your first clip is free to make right now.",
+  "docsUrl": "https://movoa.ai/docs",
+  "websiteUrl": "https://movoa.ai/",
+  "categories": [
+    "Video",
+    "Machine Learning"
+  ],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": false,
+  "addedAt": "2026-12-29",
+  "openapiUrl": "https://movoa.ai/api/v1/openapi.json",
+  "notes": "Public OpenAPI 3.1 REST API and hosted Streamable HTTP MCP server (https://movoa.ai/api/mcp) for generating AI video clips with synchronized native audio, dialogue, and sound effects across MiniMax H3 and Seedance 2.6. Public discovery manifest at https://movoa.ai/llms.txt."
+}
