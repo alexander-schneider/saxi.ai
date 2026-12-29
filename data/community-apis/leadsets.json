@@ -10,7 +10,7 @@
   "auth": "API Key",
   "cors": "Unknown",
   "https": true,
-  "free": true,
+  "free": false,
   "addedAt": "2026-12-29",
   "openapiUrl": "",
   "notes": "Gives developers and AI agents access to 250M+ B2B people records and 80M+ company records for prospecting and enrichment."
