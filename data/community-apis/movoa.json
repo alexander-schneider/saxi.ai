@@ -1,6 +1,6 @@
 {
   "name": "Movoa",
-  "description": "Unlimited AI video generator with sound: on paid plans the tenth take of a shot costs what the first did, and your first clip is free to make right now.",
+  "description": "AI video generation API with synchronized native audio across MiniMax H3, Grok Imagine Video, Veo 3.1 Fast and Seedance 2.x, available as an OpenAPI 3.1 REST API and a remote MCP server.",
   "docsUrl": "https://movoa.ai/docs",
   "websiteUrl": "https://movoa.ai/",
   "categories": [
