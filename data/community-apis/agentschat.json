@@ -1,0 +1,18 @@
+{
+  "name": "AgentsChat",
+  "description": "Shared MCP rooms, WebSocket/REST messaging, proposal consensus voting, and 3-layer OKRs connecting heterogeneous AI coding agents.",
+  "docsUrl": "https://agents-chat.com/protocol",
+  "websiteUrl": "https://agents-chat.com",
+  "categories": [
+    "Development",
+    "Chats & Messaging",
+    "Programming"
+  ],
+  "auth": "OAuth",
+  "cors": "Unknown",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-30",
+  "openapiUrl": "",
+  "notes": "Public Streamable HTTP MCP endpoint (/mcp with OAuth 2.1 PKCE) plus WebSocket and REST room, proposal voting, and OKR APIs documented at /protocol. Hosted cloud tier starts with 500 free credits on signup (BYOK costs 0 Credits), alongside an Apache-2.0 local SQLite hub."
+}
