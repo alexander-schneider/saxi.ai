@@ -1,0 +1,16 @@
+{
+  "name": "FlashAlpha",
+  "description": "Options analytics REST API for gamma, delta, vanna and charm exposure, key levels, volatility surfaces, Greeks and options flow on US equities, ETFs and CME futures.",
+  "docsUrl": "https://flashalpha.com/docs",
+  "websiteUrl": "https://flashalpha.com/",
+  "categories": [
+    "Finance"
+  ],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-26",
+  "openapiUrl": "https://flashalpha.com/openapi.json",
+  "notes": "Documented public REST API with a free plan and an OpenAPI 3.1 spec, adding options analytics to the Finance category. Standard plans are for personal or internal use; redistributing the data or showing it to third parties needs a written licence (https://flashalpha.com/terms)."
+}
