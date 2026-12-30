@@ -1,0 +1,14 @@
+{
+  "name": "Zumpo",
+  "description": "Schedule posts for connected social accounts, check delivery status, and retrieve post engagement metrics.",
+  "docsUrl": "https://docs.zumpo.io",
+  "websiteUrl": "https://zumpo.io",
+  "categories": ["Social"],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-30",
+  "openapiUrl": "https://zumpo.io/openapi.json",
+  "notes": "Developers can use the same delivery-status workflow across multiple social platforms. The first two connected accounts are free. Live publishing to X is billed separately."
+}
