@@ -1,0 +1,17 @@
+{
+  "name": "SheetRender API",
+  "description": "REST API that turns an HTML template and your data into PDFs, one at a time or one per row of a CSV file, Excel file or JSON array.",
+  "docsUrl": "https://sheetrender.com/docs/api",
+  "websiteUrl": "https://sheetrender.com",
+  "categories": [
+    "Documents & Productivity",
+    "Development"
+  ],
+  "auth": "API Key",
+  "cors": "No",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-23",
+  "openapiUrl": "",
+  "notes": "Public REST docs. The free plan includes 50 documents a month with API access and no card, and its PDFs carry a small SheetRender footer. Paid plans start at $19 a month. Requests use a bearer API key."
+}
