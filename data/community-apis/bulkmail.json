@@ -1,0 +1,17 @@
+{
+  "name": "BulkMail",
+  "description": "Transactional email API: send verification codes, account notices and order updates from your own domain and look up the delivery result of each email.",
+  "docsUrl": "https://bulkmail.dev/en/docs",
+  "websiteUrl": "https://bulkmail.dev",
+  "categories": [
+    "Email",
+    "Development"
+  ],
+  "auth": "API Key",
+  "cors": "No",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-31",
+  "openapiUrl": "https://bulkmail.dev/openapi.json",
+  "notes": "Public docs, an OpenAPI 3.1 description and code samples for Node.js, Python, PHP, Go, Java, Ruby, C# and cURL. The free plan needs no credit card: 5 emails a day, up to 150 a month. Webhooks report delivered, delayed and bounced mail. Submitted by the BulkMail team."
+}
