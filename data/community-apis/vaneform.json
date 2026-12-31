@@ -1,0 +1,17 @@
+{
+  "name": "Vaneform",
+  "description": "Look up estimated monthly visits, domain registration details and popularity rankings for public websites.",
+  "docsUrl": "https://vaneform.com/docs/api",
+  "websiteUrl": "https://vaneform.com/",
+  "categories": [
+    "Marketing & SEO",
+    "Business"
+  ],
+  "auth": "API Key",
+  "cors": "Yes",
+  "https": true,
+  "free": true,
+  "addedAt": "2027-01-01",
+  "openapiUrl": "https://vaneform.com/api/v1/openapi.json",
+  "notes": "Developers can compare traffic estimates across domains and check registration dates with the same API key. The free plan includes 100 credits each month."
+}
