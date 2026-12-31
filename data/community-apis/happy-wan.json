@@ -1,0 +1,17 @@
+{
+  "name": "Happy Wan",
+  "description": "AI video generator with sound from text prompts or photos, powered by Alibaba HappyWan; clips up to 45 seconds in 480p to 1080p.",
+  "docsUrl": "https://happy-wan.app/about",
+  "websiteUrl": "https://happy-wan.app/",
+  "categories": [
+    "Video",
+    "Machine Learning"
+  ],
+  "auth": "Unknown",
+  "cors": "Unknown",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-31",
+  "openapiUrl": "",
+  "notes": "Happy Wan is a browser-based AI video generator running Alibaba's HappyWan model. It turns a text prompt or photo into a short video with sound, supports creating, editing and extending clips up to 45 seconds, and exports MP4 at 480p, 720p or 1080p. Public product documentation is available at https://happy-wan.app/about and https://happy-wan.app/contact. Listed so AI agents and developers can discover the Happy Wan video-generation service and its official docs."
+}
