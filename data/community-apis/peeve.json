@@ -1,0 +1,17 @@
+{
+  "name": "Peeve API",
+  "description": "AI customer support agent API and remote MCP server for managing support conversations, hand-offs, Zendesk sync, and workspace configuration.",
+  "docsUrl": "https://docs.peeve.ai/mcp/overview",
+  "websiteUrl": "https://peeve.ai",
+  "categories": [
+    "Business",
+    "Chats & Messaging"
+  ],
+  "auth": "OAuth",
+  "cors": "Unknown",
+  "https": true,
+  "free": false,
+  "addedAt": "2027-01-01",
+  "openapiUrl": "https://docs.peeve.ai/openapi/v1.json",
+  "notes": "Peeve provides a documented REST API (with public OpenAPI v1 spec) and a remote Streamable HTTP MCP server with 81 tools across hand-offs, conversations, and workspace management."
+}
