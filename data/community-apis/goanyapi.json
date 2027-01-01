@@ -1,0 +1,18 @@
+{
+  "name": "GoAnyAPI",
+  "description": "Structured SEO and marketing research data APIs covering traffic, Domain Rating history, backlinks, keyword research, Google and Bing results, Google Trends, and advertising research, with an MCP option for compatible AI clients.",
+  "docsUrl": "https://goanyapi.com/docs",
+  "websiteUrl": "https://goanyapi.com/",
+  "categories": [
+    "Marketing & SEO",
+    "Search",
+    "Development"
+  ],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": false,
+  "addedAt": "2027-01-01",
+  "openapiUrl": "",
+  "notes": "Publicly documented, externally usable data API for developers and AI agent builders. One API key and a shared credit balance cover the available HTTP APIs, with GoAnyAPI MCP for compatible AI clients and a CLI. Pricing is usage-based credits without a required subscription, so it is not a free API; each API page and the docs show its current credit cost."
+}
