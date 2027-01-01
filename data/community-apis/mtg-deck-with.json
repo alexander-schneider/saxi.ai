@@ -1,0 +1,16 @@
+{
+  "name": "MTG Deck With",
+  "description": "Competitive Magic: The Gathering decks by card, format metagames and tournament decklists.",
+  "docsUrl": "https://mtg.deck-with.com/developers",
+  "websiteUrl": "https://mtg.deck-with.com",
+  "categories": [
+    "Games & Comics"
+  ],
+  "auth": "No Auth",
+  "cors": "Yes",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-28",
+  "openapiUrl": "https://mtg.deck-with.com/api/v1/openapi.json",
+  "notes": "Free public API, no key or sign-up. I maintain it; it is an unofficial fan project."
+}
