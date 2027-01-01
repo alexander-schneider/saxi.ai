@@ -1,0 +1,16 @@
+{
+  "name": "Pepys Transcribe API",
+  "description": "Asynchronously transcribe audio and video recordings and retrieve text and timestamped segments.",
+  "docsUrl": "https://pepys.co/docs/api",
+  "websiteUrl": "https://pepys.co/",
+  "categories": [
+    "Voice",
+    "Documents & Productivity"
+  ],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": true,
+  "openapiUrl": "https://pepys.co/openapi.json",
+  "notes": "Public documentation covers asynchronous transcription from file uploads, supported links and podcast RSS feeds, plus result retrieval and completion webhooks. A free account can use the API with 60 one-time transcription credits and no card. Further usage uses prepaid credits."
+}
