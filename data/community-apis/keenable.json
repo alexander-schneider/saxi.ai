@@ -1,0 +1,17 @@
+{
+  "name": "Keenable",
+  "description": "Search and fetch API that returns ranked results and pages as clean markdown for agents.",
+  "docsUrl": "https://docs.keenable.ai/api-reference",
+  "websiteUrl": "https://keenable.ai",
+  "categories": [
+    "Search",
+    "Development"
+  ],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": true,
+  "addedAt": "2026-12-31",
+  "openapiUrl": "",
+  "notes": "Keenable lets developers give AI agents web search and page content through a documented REST API. Use an API key in the X-API-Key header; keyless public access is also available. Official Python and TypeScript SDKs, a CLI and a hosted MCP server are documented."
+}
