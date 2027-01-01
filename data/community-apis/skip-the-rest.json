@@ -1,0 +1,17 @@
+{
+  "name": "Skip The Rest",
+  "description": "Software prices for a team of your size, with the maker's own page and the day the price was seen there.",
+  "docsUrl": "https://skiptherest.com/api",
+  "websiteUrl": "https://skiptherest.com",
+  "categories": [
+    "Business",
+    "Commerce"
+  ],
+  "auth": "No Auth",
+  "cors": "Yes",
+  "https": true,
+  "free": true,
+  "addedAt": "2027-01-01",
+  "openapiUrl": "https://skiptherest.com/api/openapi.json",
+  "notes": "Answers what a software tool costs for a given number of people, such as GET /api/cost?tool=calendly&people=7. Each answer carries the plan, how the sum comes about, and the page and date behind the price. It is read only, needs no key and takes 120 requests a minute."
+}
