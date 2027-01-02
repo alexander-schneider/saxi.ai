@@ -1,0 +1,17 @@
+{
+  "name": "Outreach2day API",
+  "description": "REST API for cold email: buy domains, create SMTP/IMAP mailboxes, edit DNS records, run campaigns, and read and answer replies.",
+  "docsUrl": "https://dev.outreach2day.com",
+  "websiteUrl": "https://outreach2day.com",
+  "categories": [
+    "Email",
+    "Marketing & SEO"
+  ],
+  "auth": "API Key",
+  "cors": "Unknown",
+  "https": true,
+  "free": false,
+  "addedAt": "2027-01-02",
+  "openapiUrl": "",
+  "notes": "Public docs for external developers who set up domains, mailboxes and email campaigns from code. Paid only: mailboxes cost $2.50 each a month, from 12 mailboxes. Submitted by the Outreach2day team."
+}
